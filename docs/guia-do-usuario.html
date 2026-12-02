@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Guia do usuário: skill fachada-acm | TKR Tecnologia & Serviços</title>
+<style>
+@font-face{font-family:'Montserrat';src:url('img/Montserrat.ttf') format('truetype');font-weight:100 900}
+:root{--bg:#0b0b0e;--card:#15151b;--or:#FF6B35;--or2:#FF8F5E;--tx:#f4f4f6;--mu:#b9b9c3;--ln:rgba(255,255,255,.1);
+--hex:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='84' height='146'%3E%3Cpath d='M42 0 84 24v49L42 97 0 73V24zM42 97l42 24v49M42 97 0 121v49' fill='none' stroke='%23ffffff' stroke-width='2'/%3E%3C/svg%3E")}
+*{margin:0;padding:0;box-sizing:border-box}
+html{background:var(--bg)}
+body{font-family:'Montserrat',system-ui,sans-serif;color:var(--tx);font-size:15px;line-height:1.6;font-weight:500;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.pagina{position:relative;max-width:880px;margin:0 auto;padding:56px 48px;overflow:hidden;isolation:isolate;
+background:radial-gradient(800px 650px at 90% 100%,rgba(255,107,53,.22),transparent 65%),linear-gradient(180deg,#121217 0%,#0b0b0e 55%,#150c08 100%);border-bottom:1px solid var(--ln)}
+.pagina::before{content:'';position:absolute;inset:0;background:var(--hex);background-size:84px 146px;opacity:.05;z-index:-1}
+h1{font-size:44px;line-height:1.08;font-weight:900;letter-spacing:-.5px}
+h2{font-size:28px;font-weight:800;line-height:1.2;margin-bottom:6px}
+h3{font-size:16px;font-weight:800;margin:22px 0 6px}
+.or{color:var(--or);text-shadow:0 0 34px rgba(255,107,53,.5)}
+.kicker{font-size:12px;font-weight:800;letter-spacing:2.5px;text-transform:uppercase;color:var(--or);margin-bottom:10px}
+.lead{color:var(--mu);font-size:16px;margin-bottom:22px}
+p{margin-bottom:10px}
+.mu{color:var(--mu)}
+strong{font-weight:700;color:#fff}
+ul.lista{list-style:none;margin:6px 0 12px}
+ul.lista li{position:relative;padding-left:22px;margin-bottom:7px}
+ul.lista li::before{content:'';position:absolute;left:2px;top:9px;width:8px;height:8px;border-radius:2px;background:var(--or);transform:rotate(45deg)}
+figure{margin:14px 0 16px;border:1px solid var(--ln);border-radius:14px;overflow:hidden;background:#000;break-inside:avoid}
+figure img{display:block;width:100%;height:auto}
+figcaption{font-size:12px;color:var(--mu);padding:8px 14px;background:var(--card)}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:18px 0}
+.card{background:rgba(21,21,27,.85);border:1px solid var(--ln);border-radius:14px;padding:16px 16px 12px;break-inside:avoid}
+.card b{display:block;font-size:15px;font-weight:800;color:#fff;margin-bottom:4px}
+.card span{font-size:13px;color:var(--mu);line-height:1.5;display:block}
+.card .n{font-size:28px;font-weight:900;color:var(--or);line-height:1;margin-bottom:8px}
+.passos{counter-reset:p;list-style:none;margin:16px 0}
+.passos li{counter-increment:p;position:relative;padding:0 0 14px 52px;break-inside:avoid}
+.passos li::before{content:counter(p);position:absolute;left:0;top:0;width:36px;height:36px;border-radius:50%;background:var(--or);color:#111;font-weight:900;font-size:17px;display:flex;align-items:center;justify-content:center;box-shadow:0 0 22px rgba(255,107,53,.45)}
+.passos li b{display:block;font-weight:800;color:#fff;font-size:15px;padding-top:6px}
+.passos li span{color:var(--mu);font-size:14px}
+.prompt{position:relative;background:#101015;border:1px solid rgba(255,107,53,.45);border-left:4px solid var(--or);border-radius:12px;padding:16px 18px 14px;margin:10px 0 16px;font-size:14px;line-height:1.65;white-space:pre-line;break-inside:avoid}
+.prompt .tag{position:absolute;top:-10px;right:14px;background:var(--or);color:#111;font-size:10px;font-weight:800;letter-spacing:1.5px;text-transform:uppercase;padding:2px 10px;border-radius:999px}
+.nota{background:rgba(255,107,53,.08);border:1px solid rgba(255,107,53,.3);border-radius:12px;padding:12px 16px;font-size:13.5px;color:#e9e3df;margin:12px 0;break-inside:avoid}
+.nota b{color:var(--or2)}
+table{width:100%;border-collapse:collapse;font-size:13.5px;margin:10px 0 14px;break-inside:avoid}
+td,th{text-align:left;padding:8px 10px;border-bottom:1px solid var(--ln);vertical-align:top}
+th{font-size:11px;letter-spacing:1.5px;text-transform:uppercase;color:var(--or);font-weight:800}
+td:first-child{font-weight:700;color:#fff;white-space:nowrap}
+td{color:var(--mu)}
+.btn{display:inline-block;font-size:12px;font-weight:700;border:1px solid var(--ln);background:#1b1b22;color:#fff;border-radius:999px;padding:1px 10px;white-space:nowrap}
+.dois{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.lado{display:grid;grid-template-columns:1fr 190px;gap:22px;align-items:start}
+.lado figure{margin-top:0}
+.capa{display:flex;flex-direction:column;justify-content:space-between;min-height:1000px;
+background:radial-gradient(800px 650px at 90% 100%,rgba(255,107,53,.40),transparent 65%),radial-gradient(600px 500px at 0% 0%,rgba(255,107,53,.12),transparent 60%),linear-gradient(180deg,#121217 0%,#0b0b0e 55%,#150c08 100%)}
+.capa::before{opacity:.08}
+.capa .logo{width:190px;height:auto;display:block}
+.capa h1{font-size:58px;margin:26px 0 14px}
+.capa .lead{font-size:18px;max-width:600px}
+.capa figure{box-shadow:0 30px 80px rgba(0,0,0,.6),0 0 0 1px rgba(255,107,53,.25)}
+.selo{display:flex;align-items:center;justify-content:space-between;gap:16px;border-top:1px solid var(--ln);padding-top:18px;font-size:13px;color:var(--mu)}
+.selo b{color:#fff;font-weight:800}
+.rodape{position:absolute;left:48px;right:48px;bottom:22px;display:flex;justify-content:space-between;font-size:11px;color:#77777f;letter-spacing:.3px}
+.rodape b{color:var(--or);font-weight:800}
+.contato{display:flex;align-items:center;gap:22px;background:rgba(21,21,27,.9);border:1px solid rgba(255,107,53,.35);border-radius:16px;padding:20px 22px;margin-top:22px;break-inside:avoid}
+.contato img{width:130px;height:auto}
+.contato p{margin:0}
+@media(max-width:700px){.pagina{padding:40px 20px 64px}h1{font-size:34px}.capa h1{font-size:40px}.capa{min-height:auto;gap:28px}.cards,.dois,.lado{grid-template-columns:1fr}.lado figure{max-width:240px}.rodape{left:20px;right:20px;flex-direction:column;gap:2px}td:first-child{white-space:normal}}
+@media print{@page{size:A4;margin:0}
+.pagina{width:210mm;height:297mm;max-width:none;margin:0;padding:15mm 14mm 18mm;border:0;break-after:page}
+.pagina:last-child{break-after:auto}.capa{min-height:0}}
+</style>
+</head>
+<body>
+
+<section class="pagina capa">
+  <div>
+    <img class="logo" src="img/logo-tkr.png" alt="TKR Tecnologia & Serviços">
+    <div class="kicker" style="margin-top:46px">Guia do usuário · skill fachada-acm</div>
+    <h1>Fachada em ACM<br>no <span class="or">Claude</span></h1>
+    <p class="lead">Do pedido em texto ao esboço com cotas e à apresentação 3D, nas medidas reais, com estimativa de chapas. Tudo num arquivo só, pronto para mostrar ao seu cliente.</p>
+  </div>
+  <figure><img src="img/3d-noite.jpg" alt="Apresentação 3D de uma fachada à noite"><figcaption>Exemplo gerado pela skill: fachada de 7,50 x 1,20 m, letra caixa com luz e refletores, vista noturna.</figcaption></figure>
+  <div class="selo"><span>Criado por <b>TKR Tecnologia & Serviços</b> · @tkr.tecnologia</span><span>Versão 1.0 · dezembro de 2026</span></div>
+</section>
+
+<section class="pagina">
+  <div class="kicker">1 · Visão geral</div>
+  <h2>O que a skill <span class="or">faz</span></h2>
+  <p class="lead">Você descreve a fachada para o Claude, do jeito que falaria com um projetista. Ele devolve um arquivo HTML com três telas.</p>
+  <div class="cards">
+    <div class="card"><div class="n">3D</div><b>Apresentação 3D</b><span>A fachada na parede da loja, com calçada e uma pessoa de 1,70 m para dar escala. Dá para girar, aproximar, ver de dia e de noite e baixar imagens.</span></div>
+    <div class="card"><div class="n">2D</div><b>Esboço com cotas</b><span>Vista frontal e lateral com todas as medidas: largura, módulos, alturas, letras e faixas. Pronto para aprovação.</span></div>
+    <div class="card"><div class="n">Ficha</div><b>Ficha técnica</b><span>Cores, acabamentos, paginação dos módulos, dados do letreiro e estimativa de chapas por cor.</span></div>
+  </div>
+  <h3>Por que o resultado é sempre bom</h3>
+  <p class="mu">O Claude não desenha a fachada do zero a cada pedido, como acontece quando se pede "uma imagem" a uma IA. A skill traz um modelo de desenho pronto e testado pela TKR. O Claude só preenche as medidas e as cores, e o modelo faz o resto. Por isso as proporções são reais e o visual é sempre o mesmo, de projeto profissional.</p>
+  <h3>O que você precisa</h3>
+  <ul class="lista">
+    <li><strong>Conta paga do Claude</strong> (a assinatura que você já usa).</li>
+    <li><strong>Um computador</strong> para instalar a skill. É feito uma vez só; depois ela fica na sua conta.</li>
+    <li><strong>O arquivo fachada-acm.zip</strong>, enviado pela TKR. Não descompacte.</li>
+    <li><strong>As medidas da fachada</strong>: largura e altura, no mínimo. Quanto mais dados, mais fiel o resultado.</li>
+    <li><strong>Google Chrome</strong> (computador ou celular) para abrir o arquivo gerado.</li>
+  </ul>
+  <div class="rodape"><span>Skill fachada-acm · Guia do usuário</span><span>Criado por <b>TKR Tecnologia & Serviços</b></span></div>
+</section>
+
+<section class="pagina">
+  <div class="kicker">2 · Instalação</div>
+  <h2>Instale <span class="or">uma vez</span> e use sempre</h2>
+  <p class="lead">Faça no computador, pelo site claude.ai ou pelo aplicativo do Claude para Windows ou Mac.</p>
+  <ol class="passos">
+    <li><b>Entre na sua conta</b><span>Abra claude.ai e faça login com a conta que você paga.</span></li>
+    <li><b>Ligue a criação de arquivos</b><span>Vá em <strong>Configurações &gt; Capacidades</strong> e ative <strong>Execução de código e criação de arquivos</strong>. Sem isso, a skill não consegue gerar o arquivo.</span></li>
+    <li><b>Abra a área de Skills</b><span>Procure <strong>Skills</strong> no menu <strong>Personalizar</strong>. Em algumas versões, fica em <strong>Configurações &gt; Capacidades</strong>, mais abaixo na página.</span></li>
+    <li><b>Envie o arquivo</b><span>Clique em <strong>+</strong> ou <strong>Enviar skill</strong> e escolha o <strong>fachada-acm.zip</strong> do jeito que você recebeu, sem descompactar.</span></li>
+    <li><b>Confira se está ligada</b><span>A skill <strong>fachada-acm</strong> aparece na lista. Deixe a chave dela ativada.</span></li>
+  </ol>
+  <div class="nota"><b>Os nomes dos menus mudam de vez em quando.</b> Se não achar algum, procure a palavra "Skills" nas configurações. O aplicativo também pode estar em inglês: Settings, Capabilities, Customize, Upload skill.</div>
+  <h3>Teste rápido</h3>
+  <p class="mu">Abra uma conversa nova e cole:</p>
+  <div class="prompt"><span class="tag">Copie e cole</span>Use a skill fachada-acm. Fachada de 5 m de largura por 1 m de altura, ACM preto fosco, letreiro "TESTE" em letra caixa branca de 40 cm.</div>
+  <p class="mu">Em cerca de um minuto, o Claude entrega o arquivo <strong>fachada-....html</strong> e um resumo. Se ele disser que não consegue criar arquivos, volte ao passo 2.</p>
+  <div class="rodape"><span>Skill fachada-acm · Guia do usuário</span><span>Criado por <b>TKR Tecnologia & Serviços</b></span></div>
+</section>
+
+<section class="pagina">
+  <div class="kicker">3 · Como pedir</div>
+  <h2>O prompt <span class="or">pronto</span></h2>
+  <p class="lead">Escreva como você passaria o serviço para um projetista. Este é um pedido completo:</p>
+  <div class="prompt"><span class="tag">Exemplo</span>Use a skill fachada-acm.
+Fachada de 6,00 m de largura por 1,00 m de altura, a 2,90 m do chão, em ACM azul royal brilho.
+Faixa prata metálica de 8 cm embaixo, na largura toda.
+Letreiro "ÓTICA VISÃO" em letra caixa branca de 35 cm, com luz frontal.
+Embaixo tem vitrine. Coloque 3 refletores de luz quente.
+Cliente: Ótica Visão. Minha empresa: (nome da sua empresa).
+Segue o logo em anexo, com 60 cm de largura, à esquerda do letreiro.</div>
+  <h3>Modelo para preencher</h3>
+  <div class="prompt"><span class="tag">Copie e preencha</span>Use a skill fachada-acm.
+Fachada: ___ m de largura x ___ m de altura, a ___ m do chão.
+Cor do ACM: ___ (fosco, brilho, metálico, espelhado ou madeira).
+Letreiro: "___", letras de ___ cm, cor ___, letra caixa ou adesivo, luz: nenhuma, frontal ou halo.
+Embaixo: vitrine, porta de enrolar ou parede.
+Extras: faixas, refletores, logo (anexe a imagem).
+Cliente: ___. Minha empresa: ___.</div>
+  <ul class="lista">
+    <li><strong>Só largura e altura são obrigatórias.</strong> O que faltar, o Claude completa com um padrão e diz quais padrões usou.</li>
+    <li><strong>Pode mandar foto do croqui</strong> ou da trena. Se alguma medida estiver confusa, ele pergunta antes.</li>
+    <li><strong>Logo:</strong> de preferência PNG com fundo transparente. Diga a largura que ele terá na fachada.</li>
+    <li><strong>Cor da marca:</strong> se tiver o código (ex.: #0B4EA2), passe. Senão, o nome da cor basta.</li>
+  </ul>
+  <div class="rodape"><span>Skill fachada-acm · Guia do usuário</span><span>Criado por <b>TKR Tecnologia & Serviços</b></span></div>
+</section>
+
+<section class="pagina">
+  <div class="kicker">4 · O resultado</div>
+  <h2>A apresentação <span class="or">3D</span></h2>
+  <p class="lead">Baixe o arquivo que o Claude entregou e abra no Chrome. Ele funciona sem internet e não precisa instalar nada.</p>
+  <figure><img src="img/3d-dia.jpg" alt="Tela 3D de dia"><figcaption>Aba 3D, vista de dia, com as medidas ligadas.</figcaption></figure>
+  <table>
+    <tr><th>Botão ou gesto</th><th>O que faz</th></tr>
+    <tr><td><span class="btn">Frente</span> <span class="btn">Esquerda</span> <span class="btn">Direita</span></td><td>Vistas prontas, de frente e em ângulo.</td></tr>
+    <tr><td><span class="btn">Da calçada</span></td><td>O ponto de vista de quem passa na rua, olhando para cima.</td></tr>
+    <tr><td><span class="btn">Noite</span> / <span class="btn">Dia</span></td><td>À noite aparecem o letreiro aceso, o halo e os refletores.</td></tr>
+    <tr><td><span class="btn">Medidas</span></td><td>Liga e desliga as cotas no 3D.</td></tr>
+    <tr><td><span class="btn">Baixar imagem</span></td><td>Salva uma foto exatamente como está na tela.</td></tr>
+    <tr><td>Arrastar / pinça / rodinha</td><td>Gira a cena e aproxima. Toque duplo volta à vista inicial.</td></tr>
+  </table>
+  <div class="rodape"><span>Skill fachada-acm · Guia do usuário</span><span>Criado por <b>TKR Tecnologia & Serviços</b></span></div>
+</section>
+
+<section class="pagina">
+  <div class="kicker">4 · O resultado</div>
+  <h2>O esboço <span class="or">2D</span></h2>
+  <p class="lead">O desenho técnico para o cliente aprovar e para a equipe produzir.</p>
+  <figure><img src="img/esboco-2d.jpg" alt="Esboço 2D com cotas"><figcaption>Aba Esboço 2D. O botão Baixar imagem gera o desenho em PNG.</figcaption></figure>
+  <ul class="lista">
+    <li><strong>Vista frontal</strong>: largura total, largura de cada módulo, altura da fachada e altura do chão.</li>
+    <li><strong>Detalhes</strong>: altura de cada letra e de cada faixa, com a posição.</li>
+    <li><strong>Vista lateral</strong>: profundidade da caixa de ACM em relação à parede.</li>
+    <li><strong>Carimbo</strong>: projeto, cliente, sua empresa, data e observações.</li>
+  </ul>
+  <div class="rodape"><span>Skill fachada-acm · Guia do usuário</span><span>Criado por <b>TKR Tecnologia & Serviços</b></span></div>
+</section>
+
+<section class="pagina">
+  <div class="kicker">4 · O resultado</div>
+  <h2>A ficha <span class="or">técnica</span></h2>
+  <figure><img src="img/ficha.jpg" alt="Ficha técnica"><figcaption>Aba Ficha técnica: medidas, cores, paginação dos módulos, letreiro, iluminação e estimativa de chapas por cor.</figcaption></figure>
+  <div class="nota"><b>Sobre as chapas:</b> a conta é uma estimativa para orçamento. Ela considera frente, retornos e faixas, mas não o letreiro nem a perda de corte. O plano de corte do fornecedor é que vale.</div>
+  <div class="rodape"><span>Skill fachada-acm · Guia do usuário</span><span>Criado por <b>TKR Tecnologia & Serviços</b></span></div>
+</section>
+
+<section class="pagina">
+  <div class="kicker">5 · Ajustes e envio</div>
+  <h2>Ajuste na <span class="or">conversa</span></h2>
+  <p class="lead">Na mesma conversa, peça a mudança com suas palavras. O Claude gera o arquivo de novo e diz o que mudou.</p>
+  <div class="prompt"><span class="tag">Exemplos</span>Aumenta a letra para 45 cm.
+Troca o azul por grafite metálico.
+Coloca uma faixa dourada espelhada de 10 cm no topo.
+Faz uma versão com luz halo em vez de frontal.
+Embaixo é porta de enrolar, não vitrine.</div>
+  <h3>Como mandar para o seu cliente</h3>
+  <div class="lado">
+    <ol class="passos">
+      <li><b>Abra o arquivo no Chrome</b><span>No computador, dê dois cliques. No celular, abra pelo gerenciador de arquivos e escolha o Chrome.</span></li>
+      <li><b>Escolha as melhores vistas</b><span>Normalmente: frente de dia, frente à noite e da calçada.</span></li>
+      <li><b>Baixar imagem em cada uma</b><span>E também na aba Esboço 2D, para mandar o desenho com medidas.</span></li>
+      <li><b>Mande no WhatsApp</b><span>As imagens vão como foto. Se o cliente quiser girar o 3D, envie também o arquivo .html como documento.</span></li>
+    </ol>
+    <figure><img src="img/celular.jpg" alt="Arquivo aberto no celular"><figcaption>No celular, a barra de botões rola para o lado.</figcaption></figure>
+  </div>
+  <div class="rodape"><span>Skill fachada-acm · Guia do usuário</span><span>Criado por <b>TKR Tecnologia & Serviços</b></span></div>
+</section>
+
+<section class="pagina">
+  <div class="kicker">6 · Bom saber</div>
+  <h2>Limites e <span class="or">soluções</span></h2>
+  <ul class="lista">
+    <li><strong>É um esboço para aprovação.</strong> Não é render fotográfico nem montagem sobre a foto da loja.</li>
+    <li><strong>Confira as medidas no local</strong> antes de produzir. O desenho mostra o que foi informado.</li>
+    <li><strong>Fontes</strong> vêm do Google Fonts. Abra o arquivo com internet pelo menos uma vez, senão aparece uma fonte reserva.</li>
+  </ul>
+  <table>
+    <tr><th>Problema</th><th>O que fazer</th></tr>
+    <tr><td>O Claude não usou a skill</td><td>Comece o pedido com "Use a skill fachada-acm" e confira se ela está ligada em Skills.</td></tr>
+    <tr><td>"Não consigo criar arquivos"</td><td>Ative Execução de código e criação de arquivos em Configurações &gt; Capacidades.</td></tr>
+    <tr><td>Medida errada no desenho</td><td>Diga qual está errada e o valor certo, em metros. Ex.: "a altura é 1,20 m".</td></tr>
+    <tr><td>Aviso de letreiro maior que a fachada</td><td>Aceite a altura de letra sugerida ou divida o texto em duas linhas.</td></tr>
+    <tr><td>Tela preta no 3D</td><td>Abra no Chrome atualizado, não na prévia do WhatsApp ou do e-mail.</td></tr>
+    <tr><td>No iPhone o arquivo não abre bem</td><td>Mande as imagens baixadas em vez do arquivo .html.</td></tr>
+    <tr><td>Logo com fundo branco</td><td>Peça à TKR ou ao cliente o logo em PNG com fundo transparente.</td></tr>
+  </table>
+  <div class="contato">
+    <img src="img/logo-tkr.png" alt="TKR">
+    <div><p style="font-weight:800;font-size:17px">Criado por TKR Tecnologia & Serviços</p>
+    <p class="mu">Dúvidas, ajustes na skill ou novas automações com IA para a sua empresa: fale com a gente no Instagram <strong class="or">@tkr.tecnologia</strong>.</p></div>
+  </div>
+  <div class="rodape"><span>Skill fachada-acm · Guia do usuário</span><span>Criado por <b>TKR Tecnologia & Serviços</b></span></div>
+</section>
+
+</body>
+</html>

@@ -1,0 +1,30 @@
+{
+  "projeto": "Fachada Padaria Bom Grão",
+  "cliente": "Padaria Bom Grão",
+  "empresa": "Exemplo Comunicação Visual",
+  "fachada": {
+    "largura": 7.5,
+    "altura": 1.2,
+    "profundidade": 0.2,
+    "alturaDoChao": 3.0,
+    "cor": { "nome": "Vermelho", "hex": "#B5121B", "acabamento": "brilho" }
+  },
+  "paginacao": { "sentido": "auto", "junta": 0.01 },
+  "chapa": { "largura": 1.22, "comprimento": 5.0, "dobra": 0.03 },
+  "faixas": [
+    { "nome": "Faixa inferior", "cor": { "nome": "Amarelo", "hex": "#F2C200", "acabamento": "brilho" },
+      "x": 0, "y": 0, "largura": 7.5, "altura": 0.15 }
+  ],
+  "letreiros": [
+    { "texto": "PADARIA BOM GRÃO", "altura": 0.34, "x": "centro", "y": 0.74, "cor": "#FFFFFF",
+      "tipo": "letra-caixa", "espessura": 0.05, "luz": "frontal", "fonte": "Montserrat", "peso": 800 },
+    { "texto": "PÃES · BOLOS · CAFÉ", "altura": 0.1, "x": "centro", "y": 0.36, "cor": "#F2C200",
+      "tipo": "adesivo", "fonte": "Montserrat", "peso": 700 }
+  ],
+  "loja": { "tipo": "vitrine", "parede": "#D8D2C8" },
+  "refletores": { "quantidade": 4, "temperatura": "quente" },
+  "observacoes": [
+    "Estrutura em metalon 30x30 fixada na parede existente.",
+    "Letra caixa em ACM com fita de LED interna."
+  ]
+}
