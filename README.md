@@ -82,4 +82,4 @@ Requer só Python 3 (testado no 3.12), sem dependências.
 
 - Criado por **TKR Tecnologia & Serviços**.
 - [Three.js](https://threejs.org) r128, licença MIT, Copyright 2010-2021 Three.js Authors.
-- Fonte Montserrat, SIL Open Font License, usada no guia.
+- Fonte Montserrat, SIL Open Font License 1.1, usada no guia (licença em [docs/img/OFL-Montserrat.txt](docs/img/OFL-Montserrat.txt)).
